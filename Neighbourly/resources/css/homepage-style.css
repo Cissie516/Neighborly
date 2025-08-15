@@ -1,0 +1,38 @@
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+    
+    .card-hero {
+        min-height: auto;
+        padding: var(--spacing-xl) 0;
+    }
+    
+    .text-hero {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+/* Ensure proper focus for keyboard navigation */
+.card-area:focus {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.card-area:focus::after {
+    transform: scaleX(1);
+}
